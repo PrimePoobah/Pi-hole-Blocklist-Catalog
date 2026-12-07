@@ -8,7 +8,7 @@
 ![License](https://img.shields.io/badge/License-AGPL--3.0-orange?style=flat-square)
 ![Pi-hole v6 Compatible](https://img.shields.io/badge/Pi--hole-v6%20Compatible-brightgreen?style=flat-square)
 ![Curated Monthly](https://img.shields.io/badge/Curated-Monthly-blue?style=flat-square)
-![Current Catalog](https://img.shields.io/badge/Catalog-October%202026-2ea44f?style=flat-square)
+![Current Catalog](https://img.shields.io/badge/Catalog-December%202026-2ea44f?style=flat-square)
 
 ---
 
